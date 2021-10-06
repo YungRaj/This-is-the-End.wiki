@@ -11,9 +11,9 @@ Once the player is within effective attack range, the AI will switch to "Attack"
 
 Upon receiving damage (or some other programmatic factor), the AI may choose to switch to the "Block" state in an attempt to stay alive. The AI may also switch to the "Retreat" state to get a better fighting chance against the player, either to increase the distance between the AI and player, or to take advantage of the environment (eg, traps).
 
-![TITE_AI_FSM drawio](https://user-images.githubusercontent.com/8490448/136165707-2f68cde1-4c10-4ff5-90d6-17cf9fad738f.png)
-
 Should the player retreat off-screen or receive a game over, the AI reset to their idle state.
+
+![TITE_AI_FSM drawio](https://user-images.githubusercontent.com/8490448/136165707-2f68cde1-4c10-4ff5-90d6-17cf9fad738f.png)
 
 
 
